@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://https://www.linkedin.com/in/avanish3077/">
+  <a href="https://www.linkedin.com/in/avanish3077/">
     <img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge">
   </a>
   <a href="mailto:it.t20213077@gmail.com">
