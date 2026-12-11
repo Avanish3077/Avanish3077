@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/">
+  <a href="https://https://www.linkedin.com/in/avanish3077/">
     <img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge">
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:it.t20213077@gmail.com">
     <img alt="Send me an email" src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge">
   </a>
 </p>
